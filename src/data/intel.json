@@ -1,5 +1,47 @@
 [
   {
+    "id": "7713251e8a62",
+    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "source": "The Hacker News",
+    "published": "2026-12-03T05:44:47.000Z",
+    "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has…",
+    "score": 8,
+    "matched": [
+      "campaign"
+    ],
+    "kind": "campaign",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 2
+    }
+  },
+  {
+    "id": "c6c24fd927e4",
+    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+    "source": "Microsoft Security",
+    "published": "2026-12-03T02:34:26.000Z",
+    "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and…",
+    "score": 5,
+    "matched": [
+      "backdoor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 34,
+      "defanged": 48,
+      "addresses": 8,
+      "heading": true,
+      "evidence": 93
+    }
+  },
+  {
     "id": "73a48b4594df",
     "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
     "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
@@ -22,27 +64,6 @@
     }
   },
   {
-    "id": "a514f13b09a4",
-    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-    "source": "The Hacker News",
-    "published": "2026-12-01T05:10:24.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing…",
-    "score": 5,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "73977f6df9d8",
     "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
     "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
@@ -62,28 +83,6 @@
       "addresses": 26,
       "heading": true,
       "evidence": 73
-    }
-  },
-  {
-    "id": "159ce0fc46d8",
-    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-    "source": "The Hacker News",
-    "published": "2026-11-30T15:16:38.000Z",
-    "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can…",
-    "score": 4,
-    "matched": [
-      "breach",
-      "backdoor"
-    ],
-    "kind": "other",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 1,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 1
     }
   },
   {
@@ -173,71 +172,6 @@
     }
   },
   {
-    "id": "f5eee8a53f92",
-    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-    "source": "The Hacker News",
-    "published": "2026-11-26T15:13:41.000Z",
-    "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity…",
-    "score": 4,
-    "matched": [
-      "campaign",
-      "compromised",
-      "malware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 13,
-      "addresses": 6,
-      "heading": false,
-      "evidence": 19
-    }
-  },
-  {
-    "id": "27c41b73faa5",
-    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-    "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-    "source": "The Hacker News",
-    "published": "2026-11-26T10:57:55.000Z",
-    "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to…",
-    "score": 4,
-    "matched": [
-      "phishing"
-    ],
-    "kind": "other",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "1d57aa7ac03a",
-    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "source": "The Hacker News",
-    "published": "2026-11-26T06:44:46.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that…",
-    "score": 5,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 7,
-      "addresses": 3,
-      "heading": true,
-      "evidence": 13
-    }
-  },
-  {
     "id": "851806c24f2d",
     "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
     "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
@@ -280,27 +214,6 @@
     }
   },
   {
-    "id": "d52cc031d711",
-    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-    "source": "The Hacker News",
-    "published": "2026-11-25T11:23:26.000Z",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by…",
-    "score": 5,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "be8229fa8688",
     "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
     "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
@@ -314,27 +227,6 @@
       "compromise"
     ],
     "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "db22ce6bdf49",
-    "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-    "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "source": "The Hacker News",
-    "published": "2026-11-24T13:28:26.000Z",
-    "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The…",
-    "score": 6,
-    "matched": [
-      "zero-day"
-    ],
-    "kind": "exploited",
     "indicators": {
       "v": 2,
       "hashes": 0,
@@ -363,6 +255,27 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
+    }
+  },
+  {
+    "id": "d776fb99c1e5",
+    "title": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
+    "url": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure",
+    "source": "Huntress",
+    "published": "2026-11-23T14:00:00.000Z",
+    "summary": "Tradecraft Tuesday recap: convincing ClickFix lures, the infrastructure behind fake verification pages, varied payloads, and how to stop the paste.",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 322,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 322
     }
   },
   {
@@ -539,27 +452,6 @@
     }
   },
   {
-    "id": "24b3e7c01273",
-    "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
-    "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/",
-    "source": "Unit 42",
-    "published": "2026-11-16T23:00:55.000Z",
-    "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian…",
-    "score": 4,
-    "matched": [
-      "campaign"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 70,
-      "defanged": 12,
-      "addresses": 2,
-      "heading": true,
-      "evidence": 87
-    }
-  },
-  {
     "id": "04d39ddabcc8",
     "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
     "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
@@ -581,6 +473,27 @@
     }
   },
   {
+    "id": "d3744b009208",
+    "title": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
+    "url": "https://www.huntress.com/blog/geovision-camera-software-xmrig-cryptominer",
+    "source": "Huntress",
+    "published": "2026-11-13T14:00:00.000Z",
+    "summary": "Attackers abused publicly exposed GeoVision camera software at 13 organizations, tried to disable Defender, and deployed XMRig. Get the IoCs and next steps.",
+    "score": 9,
+    "matched": [
+      "IOCs"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 363,
+      "defanged": 19,
+      "addresses": 6,
+      "heading": true,
+      "evidence": 391
+    }
+  },
+  {
     "id": "3fc47aadd661",
     "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
     "url": "https://securelist.com/esxi-ransomware/121959/",
@@ -599,29 +512,6 @@
       "addresses": 4,
       "heading": true,
       "evidence": 16
-    }
-  },
-  {
-    "id": "0b87a9ed514f",
-    "title": "T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers",
-    "url": "https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers",
-    "source": "Fortinet",
-    "published": "2026-11-12T14:00:00.000Z",
-    "summary": "FortiGuard Labs analyzes a campaign that brute-forces Microsoft SQL Server logins and abuses T-SQL to deploy a Monero miner and Gh0st RAT",
-    "score": 4,
-    "matched": [
-      "campaign",
-      "compromised",
-      "malware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 14,
-      "defanged": 58,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 74
     }
   },
   {
@@ -647,26 +537,25 @@
     }
   },
   {
-    "id": "1e9f8c6cb4be",
-    "title": "ChatGPT Lockdown Mode Bypass: Phishing, Malware Delivery, and Silent Data Exfiltration",
-    "url": "https://research.checkpoint.com/2026/chatgpt-lockdown-mode-bypass-phishing-malware-delivery-and-silent-data-exfiltration/",
-    "source": "Check Point Research",
-    "published": "2026-11-05T14:00:11.000Z",
-    "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Earlier this year, Check Point Research disclosed a security flaw in ChatGPT’s code-execution runtime that allowed sensitive conversation data to be silently…",
-    "score": 4,
+    "id": "7053d8e9d808",
+    "title": "Beyond the clipboard: The evolving tradecraft of ClickFix",
+    "url": "https://www.huntress.com/blog/the-evolving-tradecraft-of-clickfix",
+    "source": "Huntress",
+    "published": "2026-11-10T14:00:00.000Z",
+    "summary": "ClickFix techniques are evolving. Huntress breaks down four attack chains: lateral movement, hidden PNG payloads, Node.js RATs and cache seeing.",
+    "score": 8,
     "matched": [
-      "malware",
-      "phishing",
-      "exfiltration"
+      "ClickFix",
+      "lateral movement"
     ],
-    "kind": "other",
+    "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
+      "hashes": 427,
+      "defanged": 15,
+      "addresses": 3,
+      "heading": true,
+      "evidence": 448
     }
   },
   {
@@ -688,49 +577,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 1
-    }
-  },
-  {
-    "id": "b2262f0cdc27",
-    "title": "Free the Model, Sell the Gateway: Prompt Adware hidden in Jailbreak Bundles",
-    "url": "https://research.checkpoint.com/2026/free-the-model-sell-the-gateway-prompt-adware-hidden-in-jailbreak-bundles/",
-    "source": "Check Point Research",
-    "published": "2026-11-03T13:57:04.000Z",
-    "summary": "Key Points Free the Model, Sell the Gateway: Prompt Adware hidden in Jailbreak Bundles Check Point Research found a misconfigured webserver of a threat actor operating the Cobalt Strike framework. Besides an open Cobalt…",
-    "score": 4,
-    "matched": [
-      "threat actor"
-    ],
-    "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "ab0a179713e5",
-    "title": "BITTER Expands Its Arsenal with PapRAT",
-    "url": "https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT",
-    "source": "Fortinet",
-    "published": "2026-11-02T14:00:00.000Z",
-    "summary": "FortiGuard Labs examines a BITTER cyberespionage campaign targeting South Asian organizations through three attack chains and the PapRAT remote access trojan",
-    "score": 4,
-    "matched": [
-      "campaign",
-      "remote access trojan"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 6,
-      "defanged": 26,
-      "addresses": 3,
-      "heading": false,
-      "evidence": 35
     }
   },
   {
@@ -778,28 +624,6 @@
     }
   },
   {
-    "id": "e846d42a1b38",
-    "title": "Tricks from the Past deployed via signed ChatGPT and Claude binaries",
-    "url": "https://research.checkpoint.com/2026/tricks-from-the-past-deployed-via-signed-chatgpt-and-claude-binaries/",
-    "source": "Check Point Research",
-    "published": "2026-10-27T13:03:27.000Z",
-    "summary": "Key Points Introduction Over the past two months, we have been tracking a campaign that abuses the popularity of AI tools such as ChatGPT and Claude to spread a custom malware chain we call Yoba. The attackers use fake…",
-    "score": 4,
-    "matched": [
-      "campaign",
-      "malware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 30,
-      "defanged": 32,
-      "addresses": 2,
-      "heading": true,
-      "evidence": 67
-    }
-  },
-  {
     "id": "b5839e211a21",
     "title": "SEO Poisoning Campaign Delivers New Armorsteal Malware",
     "url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
@@ -823,24 +647,25 @@
     }
   },
   {
-    "id": "36e6f494995c",
-    "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
-    "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
-    "source": "ESET Research",
-    "published": "2026-10-22T08:45:00.000Z",
-    "summary": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrainian grain firm",
-    "score": 4,
+    "id": "0eee4d6ec3f6",
+    "title": "M365 Token Spray and Replay Campaign Compromises Business Email Accounts",
+    "url": "https://www.huntress.com/blog/token-replay-spray",
+    "source": "Huntress",
+    "published": "2026-10-22T13:00:00.000Z",
+    "summary": "Huntress tracked a 10-week Microsoft 365 campaign pairing AiTM relays with token replay, rogue Entra devices, MFA tampering, and hidden inbox rules.",
+    "score": 18,
     "matched": [
-      "backdoor"
+      "campaign",
+      "AiTM"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 10,
-      "defanged": 39,
-      "addresses": 10,
+      "hashes": 410,
+      "defanged": 53,
+      "addresses": 12,
       "heading": true,
-      "evidence": 62
+      "evidence": 478
     }
   },
   {
@@ -865,6 +690,50 @@
     }
   },
   {
+    "id": "52670261af47",
+    "title": "Amazon-Themed ClickFix Campaign Serves Up Finger-Licking Malware",
+    "url": "https://www.huntress.com/blog/amazon-clickfix-finger",
+    "source": "Huntress",
+    "published": "2026-10-21T13:00:00.000Z",
+    "summary": "A Google search for Amazon business led to a ClickFix lure that dropped multiple malicious payloads onto the victim machine, including versions of Lumma Stealer and NetSupport Client RMM.",
+    "score": 18,
+    "matched": [
+      "campaign",
+      "malware",
+      "stealer"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 564,
+      "defanged": 40,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 608
+    }
+  },
+  {
+    "id": "43e827d9b471",
+    "title": "Attack Reduction in Huntress Managed ESPM: Disrupting ClickFix",
+    "url": "https://www.huntress.com/blog/espm-attack-reduction-clickfix",
+    "source": "Huntress",
+    "published": "2026-10-21T13:00:00.000Z",
+    "summary": "ClickFix tricks users into pasting malicious commands into the Windows Run dialog. See how Attack Reduction in Huntress ESPM helps prevent that from happening.",
+    "score": 9,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 402,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 402
+    }
+  },
+  {
     "id": "1ee0303eecea",
     "title": "Threat Actor Abuses Agentic AI Pentesting Framework to Target South Korean Financial Institutions",
     "url": "https://www.zscaler.com/blogs/security-research/threat-actor-abuses-agentic-ai-pentesting-framework-target-south-korean",
@@ -884,6 +753,27 @@
       "addresses": 1,
       "heading": false,
       "evidence": 2
+    }
+  },
+  {
+    "id": "bb1617835f71",
+    "title": "ClickFix to BEC in 24 Hours: Tragic Quadrant | Huntress",
+    "url": "https://www.huntress.com/blog/clickfix-bec-tragic-quadrant-doris",
+    "source": "Huntress",
+    "published": "2026-10-13T07:00:00.000Z",
+    "summary": "Doris searched for ChatGPT and ended up in a BEC scam. See how ClickFix, a stolen session cookie, and a hidden inbox rule chain into an OH $#!T moment.",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 331,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 331
     }
   },
   {
@@ -910,6 +800,70 @@
     }
   },
   {
+    "id": "41f6ab9f31ba",
+    "title": "Phishing Campaign Abuses Microsoft Power BI to Deploy Rogue RMMs",
+    "url": "https://www.huntress.com/blog/screenconnect-power-bi",
+    "source": "Huntress",
+    "published": "2026-10-07T13:00:00.000Z",
+    "summary": "A recent phishing campaign abused Microsoft Power BI links to deliver multiple rogue ScreenConnect clients.",
+    "score": 12,
+    "matched": [
+      "campaign",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 376,
+      "defanged": 30,
+      "addresses": 0,
+      "heading": true,
+      "evidence": 409
+    }
+  },
+  {
+    "id": "8a494d145a3a",
+    "title": "How Huntress Detects and Responds to a ClickFix Attack",
+    "url": "https://www.huntress.com/blog/fix-for-clickfix",
+    "source": "Huntress",
+    "published": "2026-10-05T14:00:00.000Z",
+    "summary": "ClickFix attacks leave no file to scan or block, which is why most endpoint tools miss it. See how Huntress Attack Disruption kills the chain in under a second.",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 345,
+      "defanged": 3,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 348
+    }
+  },
+  {
+    "id": "db301593e724",
+    "title": "Defender Exclusion Abuse: How Attackers Hide Malware from MDAV",
+    "url": "https://www.huntress.com/blog/you-can-run-but-you-cant-hide-defender-exclusions",
+    "source": "Huntress",
+    "published": "2026-09-30T17:30:00.000Z",
+    "summary": "See how attackers like GootKit and WhisperGate abuse Windows Defender exclusions to hide malware from AV scans — and how Huntress detects it.",
+    "score": 9,
+    "matched": [
+      "malware"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 394,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 394
+    }
+  },
+  {
     "id": "bb10b0a59e1f",
     "title": "Ransomware Leverage is Growing by the Terabyte: Takeaways from ThreatLabz 2026 Ransomware Report",
     "url": "https://www.zscaler.com/blogs/security-research/ransomware-leverage-growing-terabyte-takeaways-threatlabz-2026-ransomware",
@@ -928,6 +882,28 @@
       "addresses": 1,
       "heading": false,
       "evidence": 2
+    }
+  },
+  {
+    "id": "625d808ffc99",
+    "title": "Attackers Abuse ChatGPT Custom GPTs to Deliver RAT via ClickFix",
+    "url": "https://www.huntress.com/blog/chatgpt-custom-gpts-clickfix-rat",
+    "source": "Huntress",
+    "published": "2026-09-28T20:00:00.000Z",
+    "summary": "Huntress researchers reveal how attackers are exploiting ChatGPT Custom GPTs to spread ClickFix lures and DLL-sideloaded malware. See the full breakdown.",
+    "score": 8,
+    "matched": [
+      "malware",
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 523,
+      "defanged": 33,
+      "addresses": 2,
+      "heading": true,
+      "evidence": 561
     }
   },
   {
@@ -950,6 +926,27 @@
       "addresses": 1,
       "heading": true,
       "evidence": 29
+    }
+  },
+  {
+    "id": "3068205b2bb6",
+    "title": "The Not So Silent Miner: Threat Actor Compiles Cryptominer on the Endpoint",
+    "url": "https://www.huntress.com/blog/threat-actor-compiles-cryptominer",
+    "source": "Huntress",
+    "published": "2026-09-24T13:00:00.000Z",
+    "summary": "Threat actors exploited Samsung MagicINFO to install AnyDesk, disable Defender, and compile a Monero miner directly on a victim endpoint. Learn the detection signals.",
+    "score": 12,
+    "matched": [
+      "threat actor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 382,
+      "defanged": 2,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 388
     }
   },
   {
