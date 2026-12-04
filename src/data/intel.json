@@ -1,5 +1,91 @@
 [
   {
+    "id": "ade075e4c41a",
+    "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+    "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+    "source": "Check Point Research",
+    "published": "2026-12-04T14:00:48.000Z",
+    "summary": "Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users…",
+    "score": 8,
+    "matched": [
+      "campaign"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 66,
+      "defanged": 99,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 165
+    }
+  },
+  {
+    "id": "8390928a5db3",
+    "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+    "url": "https://www.huntress.com/blog/clickfix-incident-response",
+    "source": "Huntress",
+    "published": "2026-12-04T14:00:00.000Z",
+    "summary": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next.",
+    "score": 8,
+    "matched": [
+      "incident response",
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 374,
+      "defanged": 4,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 378
+    }
+  },
+  {
+    "id": "ee7a72690946",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "source": "The Hacker News",
+    "published": "2026-12-04T12:02:04.000Z",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the…",
+    "score": 7,
+    "matched": [
+      "campaign",
+      "intrusion"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 4,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "e5bffe57f495",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-04T12:00:00.000Z",
+    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical…",
+    "score": 12,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "5651d18fc940",
     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
@@ -86,28 +172,6 @@
     }
   },
   {
-    "id": "9998d6f06f97",
-    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-    "source": "BleepingComputer",
-    "published": "2026-12-03T14:14:17.000Z",
-    "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-    "score": 21,
-    "matched": [
-      "campaign",
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
-    }
-  },
-  {
     "id": "de53a457bfd7",
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
     "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
@@ -130,27 +194,6 @@
     }
   },
   {
-    "id": "631f88bf45b6",
-    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-    "source": "BleepingComputer",
-    "published": "2026-12-03T13:30:00.000Z",
-    "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction…",
-    "score": 6,
-    "matched": [
-      "data theft"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
-    }
-  },
-  {
     "id": "2d0677088b68",
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -169,27 +212,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "c9d2f44c8b44",
-    "title": "UK announces ransomware payment ban for public sector orgs",
-    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-    "source": "BleepingComputer",
-    "published": "2026-12-03T11:33:14.000Z",
-    "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
-    "score": 6,
-    "matched": [
-      "ransomware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
     }
   },
   {
@@ -309,50 +331,6 @@
     "score": 10,
     "matched": [
       "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "4895aa5a5bc0",
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "source": "The Hacker News",
-    "published": "2026-11-27T11:49:34.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to…",
-    "score": 7,
-    "matched": [
-      "threat actor",
-      "intrusion",
-      "remote access trojan"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 9,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 9
-    }
-  },
-  {
-    "id": "706168821faa",
-    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "source": "The Hacker News",
-    "published": "2026-11-27T05:48:20.000Z",
-    "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be…",
-    "score": 6,
-    "matched": [
-      "zero-day"
     ],
     "kind": "exploited",
     "indicators": {
@@ -685,6 +663,27 @@
     }
   },
   {
+    "id": "660400b4cfcc",
+    "title": "ESET APT Activity Report Q2 2026–Q3 2026",
+    "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
+    "source": "ESET Research",
+    "published": "2026-10-28T09:45:00.000Z",
+    "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
+    "score": 6,
+    "matched": [
+      "APT"
+    ],
+    "kind": "campaign",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "b5839e211a21",
     "title": "SEO Poisoning Campaign Delivers New Armorsteal Malware",
     "url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
@@ -883,27 +882,6 @@
     }
   },
   {
-    "id": "8a494d145a3a",
-    "title": "How Huntress Detects and Responds to a ClickFix Attack",
-    "url": "https://www.huntress.com/blog/fix-for-clickfix",
-    "source": "Huntress",
-    "published": "2026-10-05T14:00:00.000Z",
-    "summary": "ClickFix attacks leave no file to scan or block, which is why most endpoint tools miss it. See how Huntress Attack Disruption kills the chain in under a second.",
-    "score": 8,
-    "matched": [
-      "ClickFix"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 345,
-      "defanged": 3,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 348
-    }
-  },
-  {
     "id": "db301593e724",
     "title": "Defender Exclusion Abuse: How Attackers Hide Malware from MDAV",
     "url": "https://www.huntress.com/blog/you-can-run-but-you-cant-hide-defender-exclusions",
@@ -922,6 +900,27 @@
       "addresses": 0,
       "heading": false,
       "evidence": 394
+    }
+  },
+  {
+    "id": "bb10b0a59e1f",
+    "title": "Ransomware Leverage is Growing by the Terabyte: Takeaways from ThreatLabz 2026 Ransomware Report",
+    "url": "https://www.zscaler.com/blogs/security-research/ransomware-leverage-growing-terabyte-takeaways-threatlabz-2026-ransomware",
+    "source": "Zscaler ThreatLabz",
+    "published": "2026-09-30T07:01:00.000Z",
+    "summary": "Ransomware is no longer defined only by how many organizations get hit. The most important shifts are happening beneath the headline victim counts; in how attackers gain access, who they target first, and how much data…",
+    "score": 6,
+    "matched": [
+      "ransomware"
+    ],
+    "kind": "other",
+    "indicators": {
+      "v": 2,
+      "hashes": 1,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 2
     }
   },
   {
