@@ -150,28 +150,6 @@
     }
   },
   {
-    "id": "6ae8a11f2d80",
-    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-    "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-    "source": "BleepingComputer",
-    "published": "2026-12-03T15:01:11.000Z",
-    "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-    "score": 8,
-    "matched": [
-      "ClickFix",
-      "lateral movement"
-    ],
-    "kind": "technique",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 2
-    }
-  },
-  {
     "id": "de53a457bfd7",
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
     "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
@@ -921,6 +899,28 @@
       "addresses": 1,
       "heading": false,
       "evidence": 2
+    }
+  },
+  {
+    "id": "2b9965c6f274",
+    "title": "Threat Actors Use Google Ads To Target Ledger Users",
+    "url": "https://www.zscaler.com/blogs/security-research/threat-actors-use-google-ads-target-ledger-users",
+    "source": "Zscaler ThreatLabz",
+    "published": "2026-09-25T20:42:00.000Z",
+    "summary": "IntroductionIn August 2026, Zscaler ThreatLabz analyzed a phishing campaign that used fraudulent Google ads to target Ledger hardware wallet users. The ads redirected users through Google Cloud Storage and Vercel to a…",
+    "score": 6,
+    "matched": [
+      "campaign",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 1,
+      "defanged": 24,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 29
     }
   },
   {
