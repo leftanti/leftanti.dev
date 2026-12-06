@@ -86,16 +86,16 @@
     }
   },
   {
-    "id": "5651d18fc940",
-    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "id": "8dc551644728",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
     "source": "BleepingComputer",
-    "published": "2026-12-04T07:37:14.000Z",
-    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-    "score": 11,
+    "published": "2026-12-04T10:50:25.000Z",
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "score": 5,
     "matched": [
       "actively exploited",
-      "in the wild"
+      "exploited in"
     ],
     "kind": "ioc",
     "indicators": {
