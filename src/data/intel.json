@@ -1,5 +1,27 @@
 [
   {
+    "id": "21cec637880a",
+    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "source": "The Hacker News",
+    "published": "2026-12-07T06:16:21.000Z",
+    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious…",
+    "score": 6,
+    "matched": [
+      "under active attack",
+      "zero-day"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "ade075e4c41a",
     "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
     "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
@@ -83,28 +105,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "8dc551644728",
-    "title": "Hackers now exploiting critical Veeam flaws patched in August",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "source": "BleepingComputer",
-    "published": "2026-12-04T10:50:25.000Z",
-    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-    "score": 5,
-    "matched": [
-      "actively exploited",
-      "exploited in"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
     }
   },
   {
@@ -321,6 +321,50 @@
     }
   },
   {
+    "id": "de2db9c3a49e",
+    "title": "2026-12-02: SmartApeSG ClickFix activity",
+    "url": "https://www.malware-traffic-analysis.net/2026/12/02/index.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-26T23:45:00.000Z",
+    "summary": "",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "technique",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "79c351d3fbf2",
+    "title": "2026-12-01: Pcap of DowntheDRAIN infostealer infection from Macfinger ClickFix campaign",
+    "url": "https://www.malware-traffic-analysis.net/2026/12/01/index.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-26T23:44:00.000Z",
+    "summary": "",
+    "score": 16,
+    "matched": [
+      "campaign",
+      "infostealer",
+      "ClickFix"
+    ],
+    "kind": "campaign",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "b368c84bce94",
     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -493,6 +537,27 @@
     }
   },
   {
+    "id": "7fdeb4a9c30c",
+    "title": "2026-11-16: Unidentified ClickFix pushes NetSupport RAT",
+    "url": "https://www.malware-traffic-analysis.net/2026/11/16/index.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-18T03:55:00.000Z",
+    "summary": "",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "technique",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "4384f903e984",
     "title": "The State of Ransomware Q3 2026",
     "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
@@ -535,24 +600,47 @@
     }
   },
   {
-    "id": "04d39ddabcc8",
-    "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-    "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion",
-    "source": "Elastic Security Labs",
-    "published": "2026-11-13T15:27:20.000Z",
-    "summary": "A CyberStrikeAI server spent 16 days in four AWS accounts using eight identities, and the CloudTrail record shows why six detection rules each caught only part of it.",
-    "score": 6,
+    "id": "6f4477b8bd79",
+    "title": "2026-11-13: Clearfake ClickFix pushes ACR/Amatera Stealer on Windows host",
+    "url": "https://www.malware-traffic-analysis.net/2026/11/13/index.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-17T04:05:00.000Z",
+    "summary": "",
+    "score": 14,
     "matched": [
-      "intrusion"
+      "stealer",
+      "ClickFix"
     ],
-    "kind": "ioc",
+    "kind": "technique",
     "indicators": {
       "v": 2,
-      "hashes": 3,
-      "defanged": 45,
-      "addresses": 3,
-      "heading": true,
-      "evidence": 54
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "4b848f03dc7d",
+    "title": "2026-11-12: Clearfake ClickFix pushes Essential macOS Stealer",
+    "url": "https://www.malware-traffic-analysis.net/2026/11/12/index2.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-17T04:00:00.000Z",
+    "summary": "",
+    "score": 12,
+    "matched": [
+      "stealer",
+      "ClickFix"
+    ],
+    "kind": "technique",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
     }
   },
   {
@@ -577,24 +665,25 @@
     }
   },
   {
-    "id": "3fc47aadd661",
-    "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
-    "url": "https://securelist.com/esxi-ransomware/121959/",
-    "source": "Securelist",
-    "published": "2026-11-13T09:00:43.000Z",
-    "summary": "Kaspersky experts analyze a recent ransomware incident and discuss why the hypervisor layer remains difficult to monitor, what common access paths adversaries use to reach it, and how to protect your ESXi systems.",
-    "score": 6,
+    "id": "c74aba33998d",
+    "title": "2026-11-12: SmartApeSG ClickFix campaign pushes CNCmachineRMS RAT",
+    "url": "https://www.malware-traffic-analysis.net/2026/11/12/index.html",
+    "source": "Malware Traffic Analysis",
+    "published": "2026-11-13T00:38:00.000Z",
+    "summary": "",
+    "score": 16,
     "matched": [
-      "ransomware"
+      "campaign",
+      "ClickFix"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 3,
-      "defanged": 6,
-      "addresses": 4,
-      "heading": true,
-      "evidence": 16
+      "hashes": 2,
+      "defanged": 12,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 15
     }
   },
   {
@@ -617,48 +706,6 @@
       "addresses": 3,
       "heading": true,
       "evidence": 448
-    }
-  },
-  {
-    "id": "3a3aab10d663",
-    "title": "Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior",
-    "url": "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models",
-    "source": "Elastic Security Labs",
-    "published": "2026-11-04T12:45:02.000Z",
-    "summary": "I tested vector search on 7,454 turns of my own agent sessions. One in seven sessions needed review, the agent’s reasoning carried more signal than the prompt, and the stored vectors answer questions nobody thought to…",
-    "score": 6,
-    "matched": [
-      "threat hunting"
-    ],
-    "kind": "other",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 1
-    }
-  },
-  {
-    "id": "660400b4cfcc",
-    "title": "ESET APT Activity Report Q2 2026–Q3 2026",
-    "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
-    "source": "ESET Research",
-    "published": "2026-10-28T09:45:00.000Z",
-    "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
-    "score": 6,
-    "matched": [
-      "APT"
-    ],
-    "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
@@ -878,49 +925,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 394
-    }
-  },
-  {
-    "id": "bb10b0a59e1f",
-    "title": "Ransomware Leverage is Growing by the Terabyte: Takeaways from ThreatLabz 2026 Ransomware Report",
-    "url": "https://www.zscaler.com/blogs/security-research/ransomware-leverage-growing-terabyte-takeaways-threatlabz-2026-ransomware",
-    "source": "Zscaler ThreatLabz",
-    "published": "2026-09-30T07:01:00.000Z",
-    "summary": "Ransomware is no longer defined only by how many organizations get hit. The most important shifts are happening beneath the headline victim counts; in how attackers gain access, who they target first, and how much data…",
-    "score": 6,
-    "matched": [
-      "ransomware"
-    ],
-    "kind": "other",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 2
-    }
-  },
-  {
-    "id": "2b9965c6f274",
-    "title": "Threat Actors Use Google Ads To Target Ledger Users",
-    "url": "https://www.zscaler.com/blogs/security-research/threat-actors-use-google-ads-target-ledger-users",
-    "source": "Zscaler ThreatLabz",
-    "published": "2026-09-25T20:42:00.000Z",
-    "summary": "IntroductionIn August 2026, Zscaler ThreatLabz analyzed a phishing campaign that used fraudulent Google ads to target Ledger hardware wallet users. The ads redirected users through Google Cloud Storage and Vercel to a…",
-    "score": 6,
-    "matched": [
-      "campaign",
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 24,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 29
     }
   },
   {
