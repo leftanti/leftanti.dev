@@ -1,5 +1,92 @@
 [
   {
+    "id": "ef691cec6e4e",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T22:32:02.000Z",
+    "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "score": 6,
+    "matched": [
+      "malware",
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 4,
+      "defanged": 3,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 8
+    }
+  },
+  {
+    "id": "13730fa1db24",
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA",
+    "published": "2026-12-07T12:00:00.000Z",
+    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "6bc3eb69a2af",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-07T08:30:41.000Z",
+    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "score": 6,
+    "matched": [
+      "exploited in",
+      "zero-day"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
+    "id": "a4330164b881",
+    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+    "source": "The Hacker News",
+    "published": "2026-12-07T08:28:10.000Z",
+    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and…",
+    "score": 8,
+    "matched": [
+      "threat actor",
+      "backdoor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 1,
+      "defanged": 2,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
     "id": "21cec637880a",
     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -98,27 +185,6 @@
       "known exploited"
     ],
     "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "f826bc33c8c8",
-    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-    "source": "The Hacker News",
-    "published": "2026-12-04T07:08:57.000Z",
-    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…",
-    "score": 6,
-    "matched": [
-      "ransomware"
-    ],
-    "kind": "other",
     "indicators": {
       "v": 2,
       "hashes": 0,
@@ -232,28 +298,6 @@
       "addresses": 1,
       "heading": false,
       "evidence": 2
-    }
-  },
-  {
-    "id": "73a48b4594df",
-    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-    "source": "The Hacker News",
-    "published": "2026-12-01T09:37:01.000Z",
-    "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital…",
-    "score": 6,
-    "matched": [
-      "campaign",
-      "malware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 2,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 3
     }
   },
   {
@@ -514,29 +558,6 @@
     }
   },
   {
-    "id": "816d68936508",
-    "title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
-    "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
-    "source": "Securelist",
-    "published": "2026-11-18T07:00:07.000Z",
-    "summary": "How does a ransomware gang sell a “forced audit”? We break down AuditTeam’s OpsAgent implant, its Rust rewrite, and the extortion model demanding a consulting fee to delete stolen data.",
-    "score": 6,
-    "matched": [
-      "extortion",
-      "ransomware",
-      "implant"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 13,
-      "defanged": 9,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 26
-    }
-  },
-  {
     "id": "7fdeb4a9c30c",
     "title": "2026-11-16: Unidentified ClickFix pushes NetSupport RAT",
     "url": "https://www.malware-traffic-analysis.net/2026/11/16/index.html",
@@ -548,27 +569,6 @@
       "ClickFix"
     ],
     "kind": "technique",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "4384f903e984",
-    "title": "The State of Ransomware Q3 2026",
-    "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
-    "source": "Check Point Research",
-    "published": "2026-11-17T22:01:28.000Z",
-    "summary": "Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming…",
-    "score": 6,
-    "matched": [
-      "ransomware"
-    ],
-    "kind": "other",
     "indicators": {
       "v": 2,
       "hashes": 0,
