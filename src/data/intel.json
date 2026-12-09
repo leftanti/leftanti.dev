@@ -1,45 +1,66 @@
 [
   {
-    "id": "164cc3afd8a0",
-    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+    "id": "22c162ba897b",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
     "source": "BleepingComputer",
-    "published": "2026-12-08T15:01:11.000Z",
-    "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain…",
+    "published": "2026-12-09T11:00:00.000Z",
+    "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
     "score": 6,
     "matched": [
-      "zero-day"
+      "ransomware"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 1,
+      "hashes": 2,
       "defanged": 0,
       "addresses": 1,
       "heading": true,
-      "evidence": 5
+      "evidence": 6
     }
   },
   {
-    "id": "ef691cec6e4e",
-    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "id": "69a563a536ac",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
     "source": "BleepingComputer",
-    "published": "2026-12-07T22:32:02.000Z",
-    "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "published": "2026-12-08T20:55:48.000Z",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
     "score": 6,
     "matched": [
-      "malware",
+      "supply chain"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "898bb184c23c",
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "source": "Microsoft Security",
+    "published": "2026-12-08T19:31:32.000Z",
+    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign…",
+    "score": 16,
+    "matched": [
+      "campaign",
       "ClickFix"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 4,
-      "defanged": 3,
+      "hashes": 11,
+      "defanged": 26,
       "addresses": 1,
-      "heading": false,
-      "evidence": 8
+      "heading": true,
+      "evidence": 41
     }
   },
   {
@@ -945,28 +966,6 @@
       "addresses": 1,
       "heading": true,
       "evidence": 388
-    }
-  },
-  {
-    "id": "751077092345",
-    "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
-    "url": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
-    "source": "ESET Research",
-    "published": "2026-09-17T08:50:00.000Z",
-    "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
-    "score": 7,
-    "matched": [
-      "APT",
-      "backdoor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 19,
-      "addresses": 18,
-      "heading": true,
-      "evidence": 42
     }
   },
   {
