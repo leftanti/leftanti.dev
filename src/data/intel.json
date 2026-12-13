@@ -1,5 +1,28 @@
 [
   {
+    "id": "56a924eb7a65",
+    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "source": "The Hacker News",
+    "published": "2026-12-13T06:14:43.000Z",
+    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing…",
+    "score": 16,
+    "matched": [
+      "campaign",
+      "threat actor",
+      "implant"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 10,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 10
+    }
+  },
+  {
     "id": "607d8797ba45",
     "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
@@ -108,29 +131,6 @@
       "addresses": 2,
       "heading": false,
       "evidence": 39
-    }
-  },
-  {
-    "id": "3530d3fbbc20",
-    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "source": "BleepingComputer",
-    "published": "2026-12-10T23:15:51.000Z",
-    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in…",
-    "score": 14,
-    "matched": [
-      "campaign",
-      "threat actor",
-      "compromise"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
     }
   },
   {
