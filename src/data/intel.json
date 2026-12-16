@@ -1,5 +1,49 @@
 [
   {
+    "id": "85e7263061ac",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "source": "The Hacker News",
+    "published": "2026-12-16T18:49:03.000Z",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…",
+    "score": 13,
+    "matched": [
+      "actively exploited",
+      "exploited in",
+      "in the wild"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 3,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
+    "id": "2ec195861d31",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-16T08:29:14.000Z",
+    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "score": 6,
+    "matched": [
+      "ransomware"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
     "id": "9381a719dcc6",
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
@@ -193,6 +237,27 @@
     }
   },
   {
+    "id": "d304b035c868",
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "The Hacker News",
+    "published": "2026-12-12T09:44:28.000Z",
+    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
+    "score": 6,
+    "matched": [
+      "backdoor"
+    ],
+    "kind": "other",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "607d8797ba45",
     "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
@@ -211,6 +276,27 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
+    }
+  },
+  {
+    "id": "bd71898138a4",
+    "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+    "url": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
+    "source": "Elastic Security Labs",
+    "published": "2026-12-11T16:45:00.000Z",
+    "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
+    "score": 6,
+    "matched": [
+      "ransomware"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 1,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": true,
+      "evidence": 4
     }
   },
   {
@@ -327,49 +413,6 @@
     }
   },
   {
-    "id": "9c30a7e47502",
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-    "source": "The Hacker News",
-    "published": "2026-12-10T10:45:54.000Z",
-    "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake…",
-    "score": 8,
-    "matched": [
-      "campaign",
-      "ClickFix"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 3,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 3
-    }
-  },
-  {
-    "id": "d9556e38583a",
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-    "source": "The Hacker News",
-    "published": "2026-12-10T06:25:53.000Z",
-    "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3…",
-    "score": 10,
-    "matched": [
-      "actively exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "5d2b6ae628b1",
     "title": "2026-12-09: SmartApeSG ClickFix to intial malware to follow-up malware",
     "url": "https://www.malware-traffic-analysis.net/2026/12/09/index.html",
@@ -411,27 +454,6 @@
       "addresses": 3,
       "heading": true,
       "evidence": 13
-    }
-  },
-  {
-    "id": "9bb4bb039a5d",
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-    "source": "The Hacker News",
-    "published": "2026-12-09T17:28:54.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point…",
-    "score": 8,
-    "matched": [
-      "campaign"
-    ],
-    "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 1,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 1
     }
   },
   {
@@ -999,28 +1021,6 @@
       "addresses": 1,
       "heading": true,
       "evidence": 388
-    }
-  },
-  {
-    "id": "751077092345",
-    "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
-    "url": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
-    "source": "ESET Research",
-    "published": "2026-09-17T08:50:00.000Z",
-    "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
-    "score": 7,
-    "matched": [
-      "APT",
-      "backdoor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 19,
-      "addresses": 18,
-      "heading": true,
-      "evidence": 42
     }
   },
   {
