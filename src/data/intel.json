@@ -1,5 +1,90 @@
 [
   {
+    "id": "9381a719dcc6",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "source": "The Hacker News",
+    "published": "2026-12-15T16:22:43.000Z",
+    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant…",
+    "score": 6,
+    "matched": [
+      "supply chain"
+    ],
+    "kind": "technique",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 2
+    }
+  },
+  {
+    "id": "90db8162e1c8",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-15T16:18:25.000Z",
+    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "score": 10,
+    "matched": [
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "e34630868a0a",
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-15T12:00:00.000Z",
+    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "57efae06bb9a",
+    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+    "source": "Securelist",
+    "published": "2026-12-15T08:48:06.000Z",
+    "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+    "score": 7,
+    "matched": [
+      "APT",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 35,
+      "defanged": 19,
+      "addresses": 4,
+      "heading": true,
+      "evidence": 61
+    }
+  },
+  {
     "id": "40773ce813d2",
     "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -43,24 +128,24 @@
     }
   },
   {
-    "id": "fe66a1d0537b",
-    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-    "source": "BleepingComputer",
-    "published": "2026-12-14T14:04:56.000Z",
-    "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-    "score": 10,
+    "id": "1f785d376082",
+    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "source": "The Hacker News",
+    "published": "2026-12-14T16:52:05.000Z",
+    "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of…",
+    "score": 6,
     "matched": [
-      "phishing"
+      "ransomware"
     ],
-    "kind": "ioc",
+    "kind": "other",
     "indicators": {
       "v": 2,
-      "hashes": 2,
+      "hashes": 0,
       "defanged": 0,
-      "addresses": 2,
+      "addresses": 0,
       "heading": false,
-      "evidence": 4
+      "evidence": 0
     }
   },
   {
@@ -242,27 +327,6 @@
     }
   },
   {
-    "id": "2ab185040f37",
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "published": "2026-12-10T12:00:00.000Z",
-    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature…",
-    "score": 10,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "9c30a7e47502",
     "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
@@ -394,27 +458,6 @@
     }
   },
   {
-    "id": "3748abd0ec64",
-    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "published": "2026-12-09T12:00:00.000Z",
-    "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability…",
-    "score": 10,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "898bb184c23c",
     "title": "ClickFix campaign targets crypto users with AI coding agent",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
@@ -434,27 +477,6 @@
       "addresses": 1,
       "heading": true,
       "evidence": 41
-    }
-  },
-  {
-    "id": "13730fa1db24",
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "source": "CISA",
-    "published": "2026-12-07T12:00:00.000Z",
-    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web…",
-    "score": 10,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
@@ -545,27 +567,6 @@
     }
   },
   {
-    "id": "e5bffe57f495",
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "published": "2026-12-04T12:00:00.000Z",
-    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical…",
-    "score": 12,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "de53a457bfd7",
     "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
     "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
@@ -585,27 +586,6 @@
       "addresses": 5,
       "heading": true,
       "evidence": 394
-    }
-  },
-  {
-    "id": "2d0677088b68",
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "source": "CISA",
-    "published": "2026-12-03T12:00:00.000Z",
-    "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of…",
-    "score": 10,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
@@ -649,27 +629,6 @@
       "addresses": 26,
       "heading": true,
       "evidence": 73
-    }
-  },
-  {
-    "id": "abe2cb94c351",
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "source": "CISA",
-    "published": "2026-11-30T12:00:00.000Z",
-    "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak…",
-    "score": 10,
-    "matched": [
-      "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
@@ -1043,25 +1002,47 @@
     }
   },
   {
-    "id": "8a3f8241ec08",
-    "title": "Operation RapidRust: APT36 Deploys RUSTYSHADE, RUSTYMOVE, PSNATCH, and BASHNATCH",
-    "url": "https://www.zscaler.com/blogs/security-research/operation-rapidrust-apt36-deploys-rustyshade-rustymove-psnatch-and",
-    "source": "Zscaler ThreatLabz",
-    "published": "2026-09-16T15:13:12.000Z",
-    "summary": "IntroductionIn August 2026, Zscaler ThreatLabz observed new activity by the Pakistan-nexus threat actor APT36 in a campaign we’re tracking as Operation RapidRust. Since our last publication about the group’s activity in…",
-    "score": 8,
+    "id": "751077092345",
+    "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
+    "url": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
+    "source": "ESET Research",
+    "published": "2026-09-17T08:50:00.000Z",
+    "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
+    "score": 7,
     "matched": [
-      "campaign",
-      "threat actor"
+      "APT",
+      "backdoor"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 13,
-      "defanged": 17,
-      "addresses": 1,
+      "hashes": 2,
+      "defanged": 19,
+      "addresses": 18,
       "heading": true,
-      "evidence": 34
+      "evidence": 42
+    }
+  },
+  {
+    "id": "64e9c45aa341",
+    "title": "From 88 lines to 1: Detecting DLL hijacking with Elastic Defend",
+    "url": "https://www.elastic.co/security-labs/threat-command/dll-search-order-hijacking-elastic-defend",
+    "source": "Elastic Security Labs",
+    "published": "2026-08-28T00:00:00.000Z",
+    "summary": "The ClickFix campaign that sideloads a malicious mscoree.dll also ships a driver to kill Elastic Endpoint. We rebuilt that DLL as a NativeAOT library, dropped it beside a signed Microsoft binary, and Elastic Defend…",
+    "score": 8,
+    "matched": [
+      "campaign",
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 3,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 3
     }
   },
   {
@@ -1084,6 +1065,29 @@
       "addresses": 11,
       "heading": false,
       "evidence": 66
+    }
+  },
+  {
+    "id": "8159851e4eb4",
+    "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware",
+    "url": "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/",
+    "source": "The DFIR Report",
+    "published": "2026-05-11T14:05:04.000Z",
+    "summary": "The EtherRAT malware family was first reported by Sysdig back in December 2025. At that time, the initial access vector was exploitation of CVE-2025-55182 (React2Shell) targeting Linux servers. In March 2026, a Windows…",
+    "score": 7,
+    "matched": [
+      "ransomware",
+      "malware",
+      "initial access"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 18,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 23
     }
   }
 ]
