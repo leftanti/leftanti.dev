@@ -23,6 +23,27 @@
     }
   },
   {
+    "id": "5699739de272",
+    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-16T12:00:00.000Z",
+    "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "2ec195861d31",
     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -62,27 +83,6 @@
       "addresses": 1,
       "heading": false,
       "evidence": 2
-    }
-  },
-  {
-    "id": "90db8162e1c8",
-    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-15T16:18:25.000Z",
-    "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-    "score": 10,
-    "matched": [
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 4
     }
   },
   {
@@ -300,29 +300,6 @@
     }
   },
   {
-    "id": "cb3dae09b941",
-    "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-    "url": "https://isc.sans.edu/diary/rss/33604",
-    "source": "SANS ISC",
-    "published": "2026-12-11T12:37:07.000Z",
-    "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May…",
-    "score": 8,
-    "matched": [
-      "actively exploited",
-      "exploited in",
-      "in the wild"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 1,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 2
-    }
-  },
-  {
     "id": "ba3f53ba5ba5",
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -410,6 +387,29 @@
       "addresses": 14,
       "heading": true,
       "evidence": 102
+    }
+  },
+  {
+    "id": "308bf721affb",
+    "title": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+    "url": "https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT",
+    "source": "Fortinet",
+    "published": "2026-12-10T14:00:00.000Z",
+    "summary": "FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan",
+    "score": 6,
+    "matched": [
+      "campaign",
+      "remote access trojan",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 14,
+      "defanged": 23,
+      "addresses": 3,
+      "heading": false,
+      "evidence": 40
     }
   },
   {
