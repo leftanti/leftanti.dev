@@ -1,5 +1,26 @@
 [
   {
+    "id": "d8320cc8fcca",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "source": "The Hacker News",
+    "published": "2026-12-17T07:14:15.000Z",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site…",
+    "score": 10,
+    "matched": [
+      "actively exploited"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": true,
+      "evidence": 3
+    }
+  },
+  {
     "id": "85e7263061ac",
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -41,27 +62,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "2ec195861d31",
-    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-16T08:29:14.000Z",
-    "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "score": 6,
-    "matched": [
-      "ransomware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
     }
   },
   {
@@ -309,29 +309,6 @@
     "score": 10,
     "matched": [
       "known exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "9675ffafb6da",
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "source": "The Hacker News",
-    "published": "2026-12-11T05:03:54.000Z",
-    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),…",
-    "score": 13,
-    "matched": [
-      "actively exploited",
-      "exploited in",
-      "in the wild"
     ],
     "kind": "exploited",
     "indicators": {
@@ -686,6 +663,27 @@
       "ClickFix"
     ],
     "kind": "technique",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "4384f903e984",
+    "title": "The State of Ransomware Q3 2026",
+    "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/",
+    "source": "Check Point Research",
+    "published": "2026-11-17T22:01:28.000Z",
+    "summary": "Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming…",
+    "score": 6,
+    "matched": [
+      "ransomware"
+    ],
+    "kind": "other",
     "indicators": {
       "v": 2,
       "hashes": 0,
