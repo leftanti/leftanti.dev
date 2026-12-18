@@ -1,5 +1,71 @@
 [
   {
+    "id": "2d9de40b5938",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-18T11:24:48.000Z",
+    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "score": 6,
+    "matched": [
+      "exploited in",
+      "zero-day"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "73d77e45cf9b",
+    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+    "source": "The Hacker News",
+    "published": "2026-12-18T08:56:08.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited…",
+    "score": 7,
+    "matched": [
+      "under active attack",
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "1c6bb5206e49",
+    "title": "A new Rekoobe variant seen in the wild",
+    "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+    "source": "Securelist",
+    "published": "2026-12-18T08:00:20.000Z",
+    "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+    "score": 8,
+    "matched": [
+      "in the wild",
+      "backdoor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 32,
+      "defanged": 0,
+      "addresses": 3,
+      "heading": true,
+      "evidence": 38
+    }
+  },
+  {
     "id": "8a2f0d564f02",
     "title": "Automated C2 Extraction For The Warden Information Stealer",
     "url": "https://www.zscaler.com/blogs/security-research/automated-c2-extraction-warden-information-stealer",
@@ -195,27 +261,6 @@
     }
   },
   {
-    "id": "9381a719dcc6",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "source": "The Hacker News",
-    "published": "2026-12-15T16:22:43.000Z",
-    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant…",
-    "score": 6,
-    "matched": [
-      "supply chain"
-    ],
-    "kind": "technique",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 1,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 2
-    }
-  },
-  {
     "id": "e34630868a0a",
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -299,50 +344,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "42c9ac6e168d",
-    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "source": "The Hacker News",
-    "published": "2026-12-14T07:48:35.000Z",
-    "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB…",
-    "score": 10,
-    "matched": [
-      "actively exploited"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 1
-    }
-  },
-  {
-    "id": "56a924eb7a65",
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "source": "The Hacker News",
-    "published": "2026-12-13T06:14:43.000Z",
-    "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing…",
-    "score": 16,
-    "matched": [
-      "campaign",
-      "threat actor",
-      "implant"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 10,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 10
     }
   },
   {
