@@ -155,6 +155,27 @@
     }
   },
   {
+    "id": "80edc8fbab61",
+    "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+    "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+    "source": "Rapid7",
+    "published": "2026-12-17T15:16:35.000Z",
+    "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted…",
+    "score": 6,
+    "matched": [
+      "zero-day"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "c5d43cd21652",
     "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
     "url": "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign",
@@ -325,27 +346,6 @@
       "addresses": 2,
       "heading": true,
       "evidence": 70
-    }
-  },
-  {
-    "id": "9fcdb2188011",
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-    "source": "The Hacker News",
-    "published": "2026-12-14T17:01:55.000Z",
-    "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks…",
-    "score": 10,
-    "matched": [
-      "campaign"
-    ],
-    "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
