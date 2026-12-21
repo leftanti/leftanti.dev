@@ -1,5 +1,28 @@
 [
   {
+    "id": "e28c0645ad00",
+    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "source": "The Hacker News",
+    "published": "2026-12-21T12:29:54.000Z",
+    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…",
+    "score": 9,
+    "matched": [
+      "campaign",
+      "infostealer",
+      "supply chain"
+    ],
+    "kind": "campaign",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "55dd4f514261",
     "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
     "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
@@ -152,27 +175,6 @@
       "addresses": 1,
       "heading": true,
       "evidence": 7
-    }
-  },
-  {
-    "id": "80edc8fbab61",
-    "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
-    "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
-    "source": "Rapid7",
-    "published": "2026-12-17T15:16:35.000Z",
-    "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted…",
-    "score": 6,
-    "matched": [
-      "zero-day"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
@@ -346,6 +348,29 @@
       "addresses": 2,
       "heading": true,
       "evidence": 70
+    }
+  },
+  {
+    "id": "91945e4c82f5",
+    "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+    "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+    "source": "The DFIR Report",
+    "published": "2026-12-14T14:44:06.000Z",
+    "summary": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote…",
+    "score": 10,
+    "matched": [
+      "threat actor",
+      "ransomware",
+      "initial access"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 4,
+      "defanged": 16,
+      "addresses": 12,
+      "heading": false,
+      "evidence": 32
     }
   },
   {
@@ -1046,28 +1071,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 3
-    }
-  },
-  {
-    "id": "e83c171f1737",
-    "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
-    "url": "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/",
-    "source": "The DFIR Report",
-    "published": "2026-06-29T13:07:17.000Z",
-    "summary": "Key Takeaways This case was first reported to customers in a threat brief released in July 2025 and in a public flash alert in August 2025 in partnership with Swisscom B2B CSIRT, which observed another intrusion tied to…",
-    "score": 9,
-    "matched": [
-      "intrusion",
-      "ransomware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 9,
-      "defanged": 46,
-      "addresses": 11,
-      "heading": false,
-      "evidence": 66
     }
   },
   {
