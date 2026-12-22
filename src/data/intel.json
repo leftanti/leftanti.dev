@@ -1,5 +1,26 @@
 [
   {
+    "id": "abccb1d5f0ad",
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "source": "The Hacker News",
+    "published": "2026-12-22T02:28:11.000Z",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
+    "score": 12,
+    "matched": [
+      "campaign"
+    ],
+    "kind": "campaign",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "31472bf1e922",
     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
@@ -45,7 +66,7 @@
   },
   {
     "id": "e28c0645ad00",
-    "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
     "source": "The Hacker News",
     "published": "2026-12-21T12:29:54.000Z",
@@ -636,27 +657,6 @@
       "addresses": 5,
       "heading": true,
       "evidence": 394
-    }
-  },
-  {
-    "id": "76bea4bde032",
-    "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-    "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-    "source": "Securelist",
-    "published": "2026-12-03T07:00:00.000Z",
-    "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains…",
-    "score": 8,
-    "matched": [
-      "campaign"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 35,
-      "defanged": 19,
-      "addresses": 6,
-      "heading": true,
-      "evidence": 63
     }
   },
   {
