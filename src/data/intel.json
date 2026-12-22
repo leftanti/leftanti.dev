@@ -1,5 +1,49 @@
 [
   {
+    "id": "31472bf1e922",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "source": "The Hacker News",
+    "published": "2026-12-21T17:56:57.000Z",
+    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian…",
+    "score": 8,
+    "matched": [
+      "threat actor",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 2,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "7c5fd0e7edb9",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "source": "BleepingComputer",
+    "published": "2026-12-21T16:01:21.000Z",
+    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+    "score": 8,
+    "matched": [
+      "campaign",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 3,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 6
+    }
+  },
+  {
     "id": "e28c0645ad00",
     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
@@ -86,28 +130,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "2d9de40b5938",
-    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-18T11:24:48.000Z",
-    "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-    "score": 6,
-    "matched": [
-      "exploited in",
-      "zero-day"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 4
     }
   },
   {
@@ -505,28 +527,6 @@
       "addresses": 18,
       "heading": true,
       "evidence": 722
-    }
-  },
-  {
-    "id": "898bb184c23c",
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-    "source": "Microsoft Security",
-    "published": "2026-12-08T19:31:32.000Z",
-    "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign…",
-    "score": 16,
-    "matched": [
-      "campaign",
-      "ClickFix"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 11,
-      "defanged": 26,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 41
     }
   },
   {
