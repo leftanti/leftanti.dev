@@ -1,5 +1,28 @@
 [
   {
+    "id": "0b8986bf24ef",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-23T09:34:17.000Z",
+    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "score": 9,
+    "matched": [
+      "exploited in",
+      "in the wild",
+      "zero-day"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
     "id": "4e3d83064b28",
     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
@@ -84,28 +107,6 @@
       "addresses": 2,
       "heading": false,
       "evidence": 4
-    }
-  },
-  {
-    "id": "7c5fd0e7edb9",
-    "title": "LastPass warns of new phishing attacks targeting master passwords",
-    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-    "source": "BleepingComputer",
-    "published": "2026-12-21T16:01:21.000Z",
-    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-    "score": 8,
-    "matched": [
-      "campaign",
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 3,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 6
     }
   },
   {
@@ -305,27 +306,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "d8320cc8fcca",
-    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-    "source": "The Hacker News",
-    "published": "2026-12-17T07:14:15.000Z",
-    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site…",
-    "score": 10,
-    "matched": [
-      "actively exploited"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": true,
-      "evidence": 3
     }
   },
   {
@@ -986,6 +966,27 @@
     }
   },
   {
+    "id": "bb1617835f71",
+    "title": "ClickFix to BEC in 24 Hours: Tragic Quadrant | Huntress",
+    "url": "https://www.huntress.com/blog/clickfix-bec-tragic-quadrant-doris",
+    "source": "Huntress",
+    "published": "2026-10-13T07:00:00.000Z",
+    "summary": "Doris searched for ChatGPT and ended up in a BEC scam. See how ClickFix, a stolen session cookie, and a hidden inbox rule chain into an OH $#!T moment.",
+    "score": 8,
+    "matched": [
+      "ClickFix"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 331,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 331
+    }
+  },
+  {
     "id": "2d98a21446b6",
     "title": "Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware",
     "url": "https://www.zscaler.com/blogs/security-research/suspected-tradertraitor-group-uses-trojanized-terraform-provider-deliver",
@@ -1052,27 +1053,6 @@
     }
   },
   {
-    "id": "3068205b2bb6",
-    "title": "The Not So Silent Miner: Threat Actor Compiles Cryptominer on the Endpoint",
-    "url": "https://www.huntress.com/blog/threat-actor-compiles-cryptominer",
-    "source": "Huntress",
-    "published": "2026-09-24T13:00:00.000Z",
-    "summary": "Threat actors exploited Samsung MagicINFO to install AnyDesk, disable Defender, and compile a Monero miner directly on a victim endpoint. Learn the detection signals.",
-    "score": 12,
-    "matched": [
-      "threat actor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 382,
-      "defanged": 2,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 388
-    }
-  },
-  {
     "id": "64e9c45aa341",
     "title": "From 88 lines to 1: Detecting DLL hijacking with Elastic Defend",
     "url": "https://www.elastic.co/security-labs/threat-command/dll-search-order-hijacking-elastic-defend",
@@ -1092,6 +1072,29 @@
       "addresses": 0,
       "heading": false,
       "evidence": 3
+    }
+  },
+  {
+    "id": "8159851e4eb4",
+    "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware",
+    "url": "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/",
+    "source": "The DFIR Report",
+    "published": "2026-05-11T14:05:04.000Z",
+    "summary": "The EtherRAT malware family was first reported by Sysdig back in December 2025. At that time, the initial access vector was exploitation of CVE-2025-55182 (React2Shell) targeting Linux servers. In March 2026, a Windows…",
+    "score": 7,
+    "matched": [
+      "ransomware",
+      "malware",
+      "initial access"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 18,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 23
     }
   }
 ]
