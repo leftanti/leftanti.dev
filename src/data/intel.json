@@ -682,28 +682,6 @@
     }
   },
   {
-    "id": "73977f6df9d8",
-    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-    "source": "Unit 42",
-    "published": "2026-11-30T22:00:04.000Z",
-    "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on…",
-    "score": 8,
-    "matched": [
-      "campaign",
-      "threat actor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 42,
-      "addresses": 26,
-      "heading": true,
-      "evidence": 73
-    }
-  },
-  {
     "id": "d776fb99c1e5",
     "title": "A Buffet of ClickFix: Lures, Infrastructure & Payloads",
     "url": "https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure",
@@ -1093,6 +1071,29 @@
       "addresses": 0,
       "heading": false,
       "evidence": 3
+    }
+  },
+  {
+    "id": "8159851e4eb4",
+    "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware",
+    "url": "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/",
+    "source": "The DFIR Report",
+    "published": "2026-05-11T14:05:04.000Z",
+    "summary": "The EtherRAT malware family was first reported by Sysdig back in December 2025. At that time, the initial access vector was exploitation of CVE-2025-55182 (React2Shell) targeting Linux servers. In March 2026, a Windows…",
+    "score": 7,
+    "matched": [
+      "ransomware",
+      "malware",
+      "initial access"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 18,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 23
     }
   }
 ]
