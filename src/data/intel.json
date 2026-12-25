@@ -1,5 +1,27 @@
 [
   {
+    "id": "e24ba72ff7ed",
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "source": "The Hacker News",
+    "published": "2026-12-25T18:28:52.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.…",
+    "score": 12,
+    "matched": [
+      "campaign",
+      "threat actor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 2,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
     "id": "b1ca902f3a6c",
     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -194,29 +216,6 @@
       "addresses": 6,
       "heading": true,
       "evidence": 60
-    }
-  },
-  {
-    "id": "3f7cfb7c7d37",
-    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-    "source": "The Hacker News",
-    "published": "2026-12-18T17:45:31.000Z",
-    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…",
-    "score": 12,
-    "matched": [
-      "compromised",
-      "backdoor",
-      "social engineering"
-    ],
-    "kind": "technique",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
