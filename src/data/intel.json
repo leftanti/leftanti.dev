@@ -87,29 +87,6 @@
     }
   },
   {
-    "id": "0b8986bf24ef",
-    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-23T09:34:17.000Z",
-    "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-    "score": 9,
-    "matched": [
-      "exploited in",
-      "in the wild",
-      "zero-day"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 3
-    }
-  },
-  {
     "id": "4e3d83064b28",
     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
@@ -142,6 +119,28 @@
     "score": 10,
     "matched": [
       "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
+    "id": "faf1780da4d8",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "published": "2026-12-22T02:39:40.000Z",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts…",
+    "score": 6,
+    "matched": [
+      "exploited in",
+      "zero-day"
     ],
     "kind": "exploited",
     "indicators": {
