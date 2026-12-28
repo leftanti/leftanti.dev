@@ -196,29 +196,6 @@
     }
   },
   {
-    "id": "e28c0645ad00",
-    "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-    "source": "The Hacker News",
-    "published": "2026-12-21T12:29:54.000Z",
-    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…",
-    "score": 9,
-    "matched": [
-      "campaign",
-      "infostealer",
-      "supply chain"
-    ],
-    "kind": "campaign",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "55dd4f514261",
     "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
     "url": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
@@ -304,6 +281,27 @@
       "addresses": 1,
       "heading": true,
       "evidence": 7
+    }
+  },
+  {
+    "id": "80edc8fbab61",
+    "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+    "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
+    "source": "Rapid7",
+    "published": "2026-12-17T15:16:35.000Z",
+    "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted…",
+    "score": 6,
+    "matched": [
+      "zero-day"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
     }
   },
   {
