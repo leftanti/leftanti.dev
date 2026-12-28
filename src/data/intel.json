@@ -1,5 +1,114 @@
 [
   {
+    "id": "a41e1a68bebf",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-28T19:59:35.000Z",
+    "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+    "score": 6,
+    "matched": [
+      "zero-day"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
+    "id": "9a1e48027e23",
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T16:27:40.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…",
+    "score": 8,
+    "matched": [
+      "campaign",
+      "threat actor"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 4,
+      "addresses": 2,
+      "heading": false,
+      "evidence": 6
+    }
+  },
+  {
+    "id": "9b7b9b9f1b1d",
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T16:09:24.000Z",
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took…",
+    "score": 8,
+    "matched": [
+      "backdoor",
+      "stealer"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 4,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "79314947bbb5",
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "source": "The Hacker News",
+    "published": "2026-12-28T16:04:50.000Z",
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware…",
+    "score": 6,
+    "matched": [
+      "campaign",
+      "malware",
+      "remote access trojan"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 3,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 3
+    }
+  },
+  {
+    "id": "538006770148",
+    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-28T12:00:00.000Z",
+    "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "e24ba72ff7ed",
     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -19,50 +128,6 @@
       "addresses": 2,
       "heading": false,
       "evidence": 4
-    }
-  },
-  {
-    "id": "b1ca902f3a6c",
-    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-24T13:02:50.000Z",
-    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-    "score": 6,
-    "matched": [
-      "zero-day"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 6
-    }
-  },
-  {
-    "id": "f53af1ab990d",
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "source": "The Hacker News",
-    "published": "2026-12-23T15:29:06.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download…",
-    "score": 6,
-    "matched": [
-      "campaign",
-      "compromise",
-      "malware"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 12,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 13
     }
   },
   {
@@ -131,28 +196,6 @@
     }
   },
   {
-    "id": "faf1780da4d8",
-    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-    "source": "The Hacker News",
-    "published": "2026-12-22T02:39:40.000Z",
-    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts…",
-    "score": 6,
-    "matched": [
-      "exploited in",
-      "zero-day"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
     "id": "abccb1d5f0ad",
     "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
@@ -171,28 +214,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "31472bf1e922",
-    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-    "source": "The Hacker News",
-    "published": "2026-12-21T17:56:57.000Z",
-    "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian…",
-    "score": 8,
-    "matched": [
-      "threat actor",
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 2,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 4
     }
   },
   {
@@ -281,27 +302,6 @@
       "addresses": 1,
       "heading": true,
       "evidence": 7
-    }
-  },
-  {
-    "id": "80edc8fbab61",
-    "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
-    "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
-    "source": "Rapid7",
-    "published": "2026-12-17T15:16:35.000Z",
-    "summary": "Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted…",
-    "score": 6,
-    "matched": [
-      "zero-day"
-    ],
-    "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
     }
   },
   {
