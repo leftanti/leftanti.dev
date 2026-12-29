@@ -88,6 +88,27 @@
     }
   },
   {
+    "id": "5bc731050f14",
+    "title": "How we traced an AWS intrusion to three CyberStrikeAI hosts",
+    "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure",
+    "source": "Elastic Security Labs",
+    "published": "2026-12-28T15:30:00.000Z",
+    "summary": "One IP reported for EC2 user-data enumeration led us to three Hong Kong hosts running CyberStrikeAI, ARTEX, and PentAGI. See how SSH keys, HTML hashes, and passive DNS linked them once we set aside framework defaults.",
+    "score": 6,
+    "matched": [
+      "intrusion"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 9,
+      "defanged": 20,
+      "addresses": 7,
+      "heading": false,
+      "evidence": 36
+    }
+  },
+  {
     "id": "538006770148",
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -186,27 +207,6 @@
       "known exploited"
     ],
     "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "abccb1d5f0ad",
-    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-    "source": "The Hacker News",
-    "published": "2026-12-22T02:28:11.000Z",
-    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19,…",
-    "score": 12,
-    "matched": [
-      "campaign"
-    ],
-    "kind": "campaign",
     "indicators": {
       "v": 2,
       "hashes": 0,
