@@ -1,5 +1,48 @@
 [
   {
+    "id": "88b85044d763",
+    "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+    "url": "https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data",
+    "source": "Fortinet",
+    "published": "2026-12-29T14:00:00.000Z",
+    "summary": "FortiGuard Labs examines a multistage Windows malware campaign that uses Microsoft impersonation and malicious browser extensions to steal financial data",
+    "score": 9,
+    "matched": [
+      "campaign",
+      "malware"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 7,
+      "defanged": 18,
+      "addresses": 2,
+      "heading": true,
+      "evidence": 30
+    }
+  },
+  {
+    "id": "d93225689c76",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-29T12:00:00.000Z",
+    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "a41e1a68bebf",
     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -18,28 +61,6 @@
       "addresses": 1,
       "heading": false,
       "evidence": 3
-    }
-  },
-  {
-    "id": "9a1e48027e23",
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-    "source": "The Hacker News",
-    "published": "2026-12-28T16:27:40.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal…",
-    "score": 8,
-    "matched": [
-      "campaign",
-      "threat actor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 4,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 6
     }
   },
   {
@@ -170,29 +191,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "4e3d83064b28",
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "source": "The Hacker News",
-    "published": "2026-12-22T17:31:20.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
-    "score": 13,
-    "matched": [
-      "phishing",
-      "adversary-in-the-middle",
-      "AiTM"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 6,
-      "addresses": 1,
-      "heading": false,
-      "evidence": 7
     }
   },
   {
@@ -1049,24 +1047,24 @@
     }
   },
   {
-    "id": "db301593e724",
-    "title": "Defender Exclusion Abuse: How Attackers Hide Malware from MDAV",
-    "url": "https://www.huntress.com/blog/you-can-run-but-you-cant-hide-defender-exclusions",
+    "id": "8a494d145a3a",
+    "title": "How Huntress Detects and Responds to a ClickFix Attack",
+    "url": "https://www.huntress.com/blog/fix-for-clickfix",
     "source": "Huntress",
-    "published": "2026-09-30T17:30:00.000Z",
-    "summary": "See how attackers like GootKit and WhisperGate abuse Windows Defender exclusions to hide malware from AV scans — and how Huntress detects it.",
-    "score": 9,
+    "published": "2026-10-05T14:00:00.000Z",
+    "summary": "ClickFix attacks leave no file to scan or block, which is why most endpoint tools miss it. See how Huntress Attack Disruption kills the chain in under a second.",
+    "score": 8,
     "matched": [
-      "malware"
+      "ClickFix"
     ],
     "kind": "ioc",
     "indicators": {
       "v": 2,
-      "hashes": 394,
-      "defanged": 0,
+      "hashes": 345,
+      "defanged": 3,
       "addresses": 0,
       "heading": false,
-      "evidence": 394
+      "evidence": 348
     }
   },
   {
