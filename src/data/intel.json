@@ -1,5 +1,48 @@
 [
   {
+    "id": "3c46abc65a77",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "source": "BleepingComputer",
+    "published": "2026-12-30T16:31:42.000Z",
+    "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+    "score": 8,
+    "matched": [
+      "campaign",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 1,
+      "addresses": 1,
+      "heading": false,
+      "evidence": 4
+    }
+  },
+  {
+    "id": "bb6d18169a65",
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "source": "CISA",
+    "published": "2026-12-30T12:00:00.000Z",
+    "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability…",
+    "score": 10,
+    "matched": [
+      "known exploited"
+    ],
+    "kind": "exploited",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "488180969009",
     "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
     "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -43,28 +86,6 @@
       "addresses": 0,
       "heading": true,
       "evidence": 3
-    }
-  },
-  {
-    "id": "8d36156278d8",
-    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-    "source": "BleepingComputer",
-    "published": "2026-12-29T20:36:45.000Z",
-    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-    "score": 6,
-    "matched": [
-      "exploited in",
-      "zero-day"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 2,
-      "defanged": 0,
-      "addresses": 1,
-      "heading": true,
-      "evidence": 6
     }
   },
   {
@@ -410,28 +431,6 @@
       "addresses": 4,
       "heading": true,
       "evidence": 61
-    }
-  },
-  {
-    "id": "40773ce813d2",
-    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-    "source": "Microsoft Security",
-    "published": "2026-12-14T18:45:07.000Z",
-    "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain,…",
-    "score": 8,
-    "matched": [
-      "stealer",
-      "supply chain"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 44,
-      "defanged": 21,
-      "addresses": 2,
-      "heading": true,
-      "evidence": 70
     }
   },
   {
