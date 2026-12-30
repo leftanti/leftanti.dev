@@ -1,5 +1,50 @@
 [
   {
+    "id": "0def7276f830",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-30T05:18:45.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…",
+    "score": 15,
+    "matched": [
+      "actively exploited",
+      "known exploited",
+      "breach"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": true,
+      "evidence": 3
+    }
+  },
+  {
+    "id": "8d36156278d8",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "published": "2026-12-29T20:36:45.000Z",
+    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+    "score": 6,
+    "matched": [
+      "exploited in",
+      "zero-day"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 2,
+      "defanged": 0,
+      "addresses": 1,
+      "heading": true,
+      "evidence": 6
+    }
+  },
+  {
     "id": "88b85044d763",
     "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
     "url": "https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data",
@@ -83,50 +128,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 4
-    }
-  },
-  {
-    "id": "79314947bbb5",
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-    "source": "The Hacker News",
-    "published": "2026-12-28T16:04:50.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware…",
-    "score": 6,
-    "matched": [
-      "campaign",
-      "malware",
-      "remote access trojan"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 3,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 3
-    }
-  },
-  {
-    "id": "5bc731050f14",
-    "title": "How we traced an AWS intrusion to three CyberStrikeAI hosts",
-    "url": "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-intrusion-infrastructure",
-    "source": "Elastic Security Labs",
-    "published": "2026-12-28T15:30:00.000Z",
-    "summary": "One IP reported for EC2 user-data enumeration led us to three Hong Kong hosts running CyberStrikeAI, ARTEX, and PentAGI. See how SSH keys, HTML hashes, and passive DNS linked them once we set aside framework defaults.",
-    "score": 6,
-    "matched": [
-      "intrusion"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 9,
-      "defanged": 20,
-      "addresses": 7,
-      "heading": false,
-      "evidence": 36
     }
   },
   {
