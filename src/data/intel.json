@@ -1,5 +1,27 @@
 [
   {
+    "id": "1ac00fd23408",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "published": "2026-12-31T08:48:35.000Z",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited…",
+    "score": 15,
+    "matched": [
+      "actively exploited",
+      "known exploited"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 1,
+      "addresses": 0,
+      "heading": true,
+      "evidence": 4
+    }
+  },
+  {
     "id": "3c46abc65a77",
     "title": "Princess Cruises phishing emails use real customer booking data",
     "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -33,29 +55,6 @@
       "known exploited"
     ],
     "kind": "exploited",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 0,
-      "addresses": 0,
-      "heading": false,
-      "evidence": 0
-    }
-  },
-  {
-    "id": "488180969009",
-    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-    "source": "The Hacker News",
-    "published": "2026-12-30T07:57:59.000Z",
-    "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and…",
-    "score": 6,
-    "matched": [
-      "campaign",
-      "malware",
-      "stealer"
-    ],
-    "kind": "campaign",
     "indicators": {
       "v": 2,
       "hashes": 0,
