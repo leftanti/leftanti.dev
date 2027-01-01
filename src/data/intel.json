@@ -1,5 +1,26 @@
 [
   {
+    "id": "e11e4fb4ad53",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": "The Hacker News",
+    "published": "2027-01-01T07:02:29.000Z",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers…",
+    "score": 8,
+    "matched": [
+      "breach"
+    ],
+    "kind": "other",
+    "indicators": {
+      "v": 2,
+      "hashes": 0,
+      "defanged": 0,
+      "addresses": 0,
+      "heading": false,
+      "evidence": 0
+    }
+  },
+  {
     "id": "051f01863b5e",
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -429,28 +450,6 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
-    }
-  },
-  {
-    "id": "57efae06bb9a",
-    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-    "source": "Securelist",
-    "published": "2026-12-15T08:48:06.000Z",
-    "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-    "score": 7,
-    "matched": [
-      "APT",
-      "phishing"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 35,
-      "defanged": 19,
-      "addresses": 4,
-      "heading": true,
-      "evidence": 61
     }
   },
   {
