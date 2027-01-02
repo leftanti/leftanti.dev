@@ -216,28 +216,6 @@
     }
   },
   {
-    "id": "e24ba72ff7ed",
-    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-    "source": "The Hacker News",
-    "published": "2026-12-25T18:28:52.000Z",
-    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.…",
-    "score": 12,
-    "matched": [
-      "campaign",
-      "threat actor"
-    ],
-    "kind": "ioc",
-    "indicators": {
-      "v": 2,
-      "hashes": 0,
-      "defanged": 2,
-      "addresses": 2,
-      "heading": false,
-      "evidence": 4
-    }
-  },
-  {
     "id": "f4d505633057",
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -450,6 +428,28 @@
       "addresses": 0,
       "heading": false,
       "evidence": 0
+    }
+  },
+  {
+    "id": "57efae06bb9a",
+    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+    "source": "Securelist",
+    "published": "2026-12-15T08:48:06.000Z",
+    "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+    "score": 7,
+    "matched": [
+      "APT",
+      "phishing"
+    ],
+    "kind": "ioc",
+    "indicators": {
+      "v": 2,
+      "hashes": 35,
+      "defanged": 19,
+      "addresses": 4,
+      "heading": true,
+      "evidence": 61
     }
   },
   {
